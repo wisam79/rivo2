@@ -1,0 +1,9 @@
+export { DashboardPage } from './dashboard-page';
+export { PosPage } from './pos-page';
+export { ProductsPage } from './products-page';
+export { InvoicesPage } from './invoices-page';
+export { ReportsPage } from './reports-page';
+export { UsersPage } from './users-page';
+export { BackupPage } from './backup-page';
+export { AuditPage } from './audit-page';
+export { SettingsPage } from './settings-page';
